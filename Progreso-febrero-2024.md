@@ -2,7 +2,7 @@
 
 ## Prueba de métodos del estado del arte
 
-Para empezar a familiarizarme con CUDA, Pytorch y la detección de carril empezaré por intentar hacer funcionar los códigos propuestos por los autores.
+Para empezar a familiarizarme con CUDA, Pytorch y la detección de carril empezaré por intentar hacer funcionar los códigos propuestos por los autores del [estado del arte](https://github.com/jamarma/tfm-muva/wiki/Trabajos-relacionados#detecci%C3%B3n-de-carril).
 
 Cada proyecto depende de una versión de CUDA y Pytorch distintas. Manejar diferentes versiones de Pytorch es factible con entornos virtuales de Python, pero manejar varias versiones de CUDA puede provocar conflictos y no siempre son sencillas de instalar.
 
