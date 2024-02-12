@@ -10,7 +10,11 @@ El objetivo del Trabajo de Fin de Máster es desarrollar un sistema de detecció
 
 Esta wiki está diseñada para subir actualizaciones sobre mi progreso mensual durante el desarrollo del proyecto.
 
-## Contenidos
+## Recursos
+
+* [Trabajos relacionados](https://github.com/jamarma/tfm-muva/wiki/Trabajos-relacionados)
+
+## Progreso mensual
 
 * [Enero 2024](https://github.com/jamarma/tfm-muva/wiki/Progreso-enero-2024)
 * [Febrero 2024](https://github.com/jamarma/tfm-muva/wiki/Progreso-febrero-2024)
