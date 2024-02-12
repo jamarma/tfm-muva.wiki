@@ -2,7 +2,7 @@
 
 ## ¿Quién soy?
 
-Soy **Javier Martínez ([jamarma](https://github.com/jamarma))** graduado en **Ingeniería de Robótica Software** (Universidad Rey Juan Carlos - 2018/2022) y estudiante de **Máster Universitario en Visión Artificial** (Universidad Rey Juan Carlos - 2023/2024).
+Soy **Javier Martínez**, graduado en **Ingeniería de Robótica Software** (Universidad Rey Juan Carlos - 2018/2022) y estudiante de **Máster Universitario en Visión Artificial** (Universidad Rey Juan Carlos - 2023/2024).
 
 ## Información
 
