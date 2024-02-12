@@ -2,13 +2,13 @@
 
 ## ¿Quién soy?
 
-Soy Javier Martínez ([jamarma](https://github.com/jamarma)) graduado en Ingeniería de Robótica Software (Universidad Rey Juan Carlos - 2018/2022) y estudiante de Máster Universitario en Visión Artificial (Universidad Rey Juan Carlos - 2023/2024).
+Soy Javier Martínez ([jamarma](https://github.com/jamarma)) graduado en **Ingeniería de Robótica Software** (Universidad Rey Juan Carlos - 2018/2022) y estudiante de **Máster Universitario en Visión Artificial** (Universidad Rey Juan Carlos - 2023/2024).
 
 ## Información
 
-El objetivo del Trabajo de Fin de Máster es desarrollar un sistema de detección de infracciones en carril bus basado en visión artificial embarcada y posicionamiento GPS.
+El objetivo del **Trabajo de Fin de Máster** es desarrollar un sistema de **detección de infracciones en carril bus** basado en visión artificial embarcada y posicionamiento GPS.
 
-Esta wiki está diseñada para subir actualizaciones sobre mi progreso mensual durante el desarrollo del proyecto.
+Esta **wiki** está diseñada para subir actualizaciones sobre mi **progreso mensual** durante el desarrollo del proyecto.
 
 ## Recursos
 
