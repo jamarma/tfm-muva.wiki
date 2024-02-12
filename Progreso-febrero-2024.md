@@ -12,6 +12,8 @@ Estuve mirando métodos como UFLD, CLRNet o LaneATT, pero la mayoría no tenía 
 
 ### LaneDet: Toolbox de inferencia para detección de carril
 
+> [Código fuente de LaneDet](https://github.com/Turoad/lanedet)
+
 El primer paso es hacer funcionar el código en mi ordenador. El proyecto tiene como requisitos: python3.8, torch==1.8.0, torchvision==0.9.0 y CUDA 10.1. He intentado instalar todo eso en mi ordenador con Ubuntu 22.04 pero no ha sido posible, CUDA 10.1 sólo es compatible hasta Ubuntu 18.04.
 
 No quería instalarme un SO que es 2 versiones más viejo y he conseguido hacer funcionar el código con: python3.10, torch==2.2.0, torchvision==0.17.0 y CUDA 12.1. Además he tenido que cambiar algunas partes del código Python para que fueran compatibles con las nuevas versiones de las librerías en Python 3.10, las apunto a continuación por si me vuelve a hacer falta.
@@ -46,3 +48,7 @@ mmcv==1.2.5
 pathspec==0.12.1
 numpy==1.23.1
 ```
+
+Con todo esto he conseguido correr el script `tools/detect.py` y hacer inferencia en mi GPU sobre el dataset CULane con todos los modelos para los que ofrece soporte. A continuación muestro un ejemplo de LaneATT (backbone ResNet18) sobre algunos frames de Test de CULane.
+
+![](https://github.com/jamarma/tfm-muva/blob/main/wiki/febrero2024/example-landet-laneatt.gif)
