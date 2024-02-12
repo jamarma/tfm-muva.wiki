@@ -3,7 +3,7 @@
 > * [Información](https://github.com/jamarma/tfm-muva/wiki#informaci%C3%B3n)
 > * [Tutor](https://github.com/jamarma/tfm-muva/wiki#tutor)
 
-## :link:Recursos
+## :link: Recursos
 
 * [Trabajos relacionados](https://github.com/jamarma/tfm-muva/wiki/Trabajos-relacionados)
 
