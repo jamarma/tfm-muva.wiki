@@ -14,6 +14,10 @@ Esta wiki está diseñada para subir actualizaciones sobre mi progreso mensual d
 
 * [Trabajos relacionados](https://github.com/jamarma/tfm-muva/wiki/Trabajos-relacionados)
 
+## Guías
+
+* [Manejar múltiples versiones de CUDA](https://github.com/jamarma/tfm-muva/wiki/Manejar-m%C3%BAltiples-versiones-de-CUDA)
+
 ## Progreso mensual
 
 * [Enero 2024](https://github.com/jamarma/tfm-muva/wiki/Progreso-enero-2024)
