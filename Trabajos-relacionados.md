@@ -27,7 +27,6 @@
 
 ### LaneNet
 
+* Es un toolbox basado en Pytorch para entrenar, testear y realizar inferencia con algunos de los modelos del estado del arte de la detección de carril.
 * [Código](https://github.com/Turoad/lanedet)
-
-Es un toolbox basado en Pytorch para entrenar, testear y realizar inferencia con algunos de los modelos del estado del arte de la detección de carril.
 
