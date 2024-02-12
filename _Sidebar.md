@@ -3,8 +3,13 @@
 > * [Información](https://github.com/jamarma/tfm-muva/wiki#informaci%C3%B3n)
 > * [Tutor](https://github.com/jamarma/tfm-muva/wiki#tutor)
 
-## :books: Recursos
+## :link:Recursos
+
 * [Trabajos relacionados](https://github.com/jamarma/tfm-muva/wiki/Trabajos-relacionados)
+
+## :books: Guías
+
+* [Manejar múltiples versiones de CUDA](https://github.com/jamarma/tfm-muva/wiki/Manejar-m%C3%BAltiples-versiones-de-CUDA)
 
 ## :calendar: Progreso mensual
 
