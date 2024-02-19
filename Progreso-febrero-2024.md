@@ -52,3 +52,21 @@ numpy==1.23.1
 Con todo esto he conseguido correr el script `tools/detect.py` y hacer inferencia en mi GPU sobre el dataset CULane con todos los modelos para los que ofrece soporte. A continuación muestro un ejemplo de LaneATT (backbone ResNet18) sobre algunos frames de Test de CULane.
 
 ![](https://github.com/jamarma/tfm-muva/blob/main/wiki/febrero2024/example-landet-laneatt.gif)
+
+### Inferencia con datos propios
+
+El siguiente objetivo es poder hacer inferencia pero usando frames propios. Para ello, he intentado entender el código fuente de [LaneDet](https://github.com/Turoad/lanedet) y, de esta manera, poder usarlo con frames que no provengan de un dataset de competición. Sin embargo, me está resultando muy complicado entender su código fuente. Está programado de una forma muy modular y general, para que funcione con muchos tipos de modelos de detección de carril, lo que dificulta mucho su entendimiento de primeras.
+
+Probé directamente a cambiar el path de frames de entrada sin tocar nada, pero no obtuve buenos resultados. Únicamente funciona bien si se introducen frames del tamaño de los datos del dataset con el que ha sido entrenado (1640x590px). Esto no me cuadra porque en los ficheros de configuración puedes cambiar la resolución esperada para los frames de entrada. Hay algo que se me está pasando por alto en el código.
+
+#### LaneATT
+
+> [Código fuente de LaneATT](https://github.com/lucastabelini/LaneATT)
+
+Viendo lo complicado que era entender el código de [LaneDet](https://github.com/Turoad/lanedet), decidí intentar entender el código fuente individual de alguno de los métodos. Elegí [LaneATT](https://github.com/lucastabelini/LaneATT) porque disponía de código para hacer inferencia en datos de test. Esta vez sí que he logrado entender el código, por lo menos la forma con la que hace inferencia.
+
+El código es demasiado complejo para lo que realmente lo necesitamos, así que mi siguiente objetivo es simplificarlo lo máximo que se pueda. Como ya había comprendido la forma en que estaba programado, decidí crear mi propio script para realizar inferencia con LaneATT sobre frames propios. El script quedó muy simple y lo conseguí hacer funcionar con éxito. El proceso de ir leyendo el código fuente original e ir eliminando las partes innecesarias para nuestro propósito, me ha servido para comprender bien su funcionamiento. Además, el script resultante me sirve como referencia para comprender el código de otros métodos futuros.
+
+A continuación muestro un ejemplo de LaneATT funcionando con mi script en un frame propio.
+
+![](https://github.com/jamarma/tfm-muva/blob/main/wiki/febrero2024/laneatt-inference-1.png)
