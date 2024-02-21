@@ -63,13 +63,11 @@ Probé directamente a cambiar el path de frames de entrada sin tocar nada, pero 
 
 > [Código fuente de LaneATT](https://github.com/lucastabelini/LaneATT)
 
-> Funcionando en python3.8 y CUDA 12.1
+> Funcionando en python3.8, CUDA 12.1, torch==2.2.0 y torchvision==0.17.0
 
 ```
 Cambios en requirements:
 
-torch==2.2.0
-torchvision==0.17.0
 ujson==5.9.0
 numpy==1.19.0
 ```
@@ -81,3 +79,33 @@ El código es demasiado complejo para lo que realmente lo necesitamos, así que 
 A continuación muestro un ejemplo de LaneATT funcionando con mi script en un frame propio.
 
 ![](https://github.com/jamarma/tfm-muva/blob/main/wiki/febrero2024/laneatt-inference-1.png)
+
+### CLRNet
+
+> [Código fuente de CLRNet](https://github.com/Turoad/CLRNet)
+
+> Funcionando en python3.10.12, CUDA 12.1, torch==2.2.0 y torchvision==0.17.0
+
+```
+Requirements:
+
+pandas
+addict
+scikit-learn
+opencv-python
+pytorch_warmup
+scikit-image
+tqdm
+p_tqdm
+imgaug>=0.4.0
+Shapely==1.7.0
+ujson==1.35
+yapf
+pathspec
+timm
+mmcv==1.2.5
+albumentations==0.4.6
+pathspec
+ptflops
+numpy==1.23.1
+```
