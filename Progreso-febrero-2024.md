@@ -1,6 +1,6 @@
 ![](https://github.com/jamarma/tfm-muva/blob/main/wiki/febrero2024/banner.png)
 
-# Prueba de métodos de detección de carril del estado del arte
+## Prueba de métodos de detección de carril del estado del arte
 
 Para empezar a familiarizarme con CUDA, Pytorch y la detección de carril empezaré por intentar hacer funcionar los códigos propuestos por los autores del [estado del arte](https://github.com/jamarma/tfm-muva/wiki/Trabajos-relacionados#detecci%C3%B3n-de-carril).
 
@@ -10,7 +10,7 @@ Tras estar pegándome con ello varios días, he conseguido solucionarlo y he esc
 
 Estuve mirando métodos como UFLD, CLRNet o LaneATT, pero la mayoría no tenía un código claro para realizar inferencia. Normalmente están enfocados en ser evaluados en datasets como [CULane](https://xingangpan.github.io/projects/CULane.html) o [TuSimple](https://github.com/TuSimple/tusimple-benchmark). Buscando encontré [LaneDet](https://github.com/Turoad/lanedet) que es un toolbox basado en Pytorch que ofrece la oportunidad de realizar inferencia con algunos de los métodos del estado del arte de detección de carril. Sabiendo esto, mi próximo objetivo es entender el código que usa para inferencia y de esta manera comprender cómo se usan los modelos de detección de carril.
 
-## LaneDet: Toolbox de inferencia para detección de carril
+### LaneDet: Toolbox de inferencia para detección de carril
 
 > [Código fuente de LaneDet](https://github.com/Turoad/lanedet)
 
@@ -52,8 +52,6 @@ numpy==1.23.1
 Con todo esto he conseguido correr el script `tools/detect.py` y hacer inferencia en mi GPU sobre el dataset CULane con todos los modelos para los que ofrece soporte. A continuación muestro un ejemplo de LaneATT (backbone ResNet18) sobre algunos frames de Test de CULane.
 
 ![](https://github.com/jamarma/tfm-muva/blob/main/wiki/febrero2024/example-landet-laneatt.gif)
-
-## Inferencia con datos propios
 
 El siguiente objetivo es poder hacer inferencia pero usando frames propios. Para ello, he intentado entender el código fuente de [LaneDet](https://github.com/Turoad/lanedet) y, de esta manera, poder usarlo con frames que no provengan de un dataset de competición. Sin embargo, me está resultando muy complicado entender su código fuente. Está programado de una forma muy modular y general, para que funcione con muchos tipos de modelos de detección de carril, lo que dificulta mucho su entendimiento de primeras.
 
