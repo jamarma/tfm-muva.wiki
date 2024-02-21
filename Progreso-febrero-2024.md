@@ -63,6 +63,17 @@ Probé directamente a cambiar el path de frames de entrada sin tocar nada, pero 
 
 > [Código fuente de LaneATT](https://github.com/lucastabelini/LaneATT)
 
+> Funcionando en python3.8 y CUDA 12.1
+
+```
+Cambios en requirements:
+
+torch==2.2.0
+torchvision==0.17.0
+ujson==5.9.0
+numpy==1.19.0
+```
+
 Viendo lo complicado que era entender el código de [LaneDet](https://github.com/Turoad/lanedet), decidí intentar entender el código fuente de alguno de los métodos por separado. Elegí [LaneATT](https://github.com/lucastabelini/LaneATT) porque disponía de código para hacer inferencia en datos de test. Esta vez sí que he logrado entender el código, por lo menos la forma con la que hace inferencia.
 
 El código es demasiado complejo para lo que realmente lo necesitamos, así que mi siguiente objetivo es simplificarlo lo máximo que se pueda. Como ya había comprendido la forma en que estaba programado, decidí crear mi propio script para realizar inferencia con LaneATT sobre frames propios. El script quedó muy simple y lo conseguí hacer funcionar con éxito. El proceso que seguí de ir leyendo el código fuente original e ir eliminando las partes innecesarias para nuestro propósito, me ha servido para comprender bien su funcionamiento. Además, el script resultante me sirve como referencia para comprender el código de otros métodos futuros.
