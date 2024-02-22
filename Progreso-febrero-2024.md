@@ -108,6 +108,8 @@ ptflops
 numpy==1.23.1
 ```
 
+He hecho funcionar su script de ejemplo con los datos de test de CULane, pero el código es bastante complicado de entender como para crearme yo un script propio que haga uso de su modelo.
+
 ### CondLaneNet
 
 > [Código fuente de CondLaneNet](https://github.com/aliyun/conditional-lane-detection)
