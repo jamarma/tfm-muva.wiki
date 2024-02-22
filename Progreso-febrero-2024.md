@@ -85,7 +85,7 @@ A continuación muestro un ejemplo de LaneATT funcionando con mi script en un fr
 > Funcionando en python3.10.12, CUDA 12.1, torch==2.2.0 y torchvision==0.17.0
 
 ```
-Requirements:
+Requirements editados:
 
 pandas
 addict
