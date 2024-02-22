@@ -107,3 +107,13 @@ pathspec
 ptflops
 numpy==1.23.1
 ```
+
+### CondLaneNet
+
+> [Código fuente de CondLaneNet](https://github.com/aliyun/conditional-lane-detection)
+
+No he conseguido hacerlo funcionar. Requiere una versión de CUDA bastante antigua.
+
+He conseguido compilar las fuentes con CUDA 12.1 realizando cambios en los ficheros .cu para hacerlos compatibles con la nueva versión de CUDA, pero me ha acabado dando problemas el paquete _mmcv_ de Python. Esto último no se puede solucionar porque las versiones recientes del paquete han eliminado módulos necesarios.
+
+La solución sería compilarlo todo con CUDA 9, pero eso de momento creo que no me merece la pena.
