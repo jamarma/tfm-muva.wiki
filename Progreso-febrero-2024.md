@@ -112,7 +112,7 @@ numpy==1.23.1
 
 > [Código fuente de CondLaneNet](https://github.com/aliyun/conditional-lane-detection)
 
-No he conseguido hacerlo funcionar. Requiere una versión de CUDA bastante antigua.
+No he conseguido hacerlo funcionar. Requiere CUDA 9 que es bastante antiguo.
 
 He conseguido compilar las fuentes con CUDA 12.1 realizando cambios en los ficheros .cu para hacerlos compatibles con la nueva versión de CUDA, pero me ha acabado dando problemas el paquete _mmcv_ de Python. Esto último no se puede solucionar porque las versiones recientes del paquete han eliminado módulos necesarios.
 
