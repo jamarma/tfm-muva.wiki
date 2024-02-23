@@ -119,3 +119,9 @@ No he conseguido hacerlo funcionar. Requiere CUDA 9 que es bastante antiguo.
 He conseguido compilar las fuentes con CUDA 12.1 realizando cambios en los ficheros .cu para hacerlos compatibles con la nueva versión de CUDA, pero me ha acabado dando problemas el paquete _mmcv_ de Python. Esto último no se puede solucionar porque las versiones recientes del paquete han eliminado módulos necesarios.
 
 La solución sería compilarlo todo con CUDA 9, pero eso de momento creo que no me merece la pena.
+
+### UFLDv2
+
+> [Código fuente de UFLDv2](https://github.com/cfzd/Ultra-Fast-Lane-Detection-v2)
+
+> Funcionando en python3.10.12, CUDA 12.1, torch==2.2.0 y torchvision==0.17.0
