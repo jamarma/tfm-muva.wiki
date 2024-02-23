@@ -93,7 +93,7 @@ Existe un fichero de configuración _.yml_ para cada par modelo-dataset. Por eje
         * nms_thres: no sé lo que es.
         * nms_topk: el número máximo de líneas que se quiere como salida.
 
-También hay parámetros para el entrenamiento y para el dataset, pero eso no lo necesitamos de momento.
+Hay muchos más parámetros para el entrenamiento y para el dataset, pero eso no lo necesitamos de momento.
 
 Los pasos para hacer inferencia los tienen encapsulados en el método eval() de la clase `LaneATT/lib/runner.py` y, resumiendo, son los siguientes:
 
