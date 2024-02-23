@@ -77,13 +77,44 @@ Método basado en _anchors_ típico en detección de objetos (YOLO, SSD). Define
 ![](https://github.com/lucastabelini/LaneATT/raw/main/data/figures/method-overview.png)
 
 
-Esta vez sí que he logrado entender el código, por lo menos la forma con la que hace inferencia.
+Esta vez sí que he logrado entender el código, por lo menos la forma con la que hace inferencia. A continuación hago un resumen de cómo tienen estructurado el código y cómo funciona:
 
-El código es demasiado complejo para lo que realmente lo necesitamos, así que mi siguiente objetivo es simplificarlo lo máximo que se pueda. Como ya había comprendido la forma en que estaba programado, decidí crear mi propio script para realizar inferencia con LaneATT sobre frames propios. El script quedó muy simple y lo conseguí hacer funcionar con éxito. El proceso que seguí de ir leyendo el código fuente original e ir eliminando las partes innecesarias para nuestro propósito, me ha servido para comprender bien su funcionamiento. Además, el script resultante me sirve como referencia para comprender el código de otros métodos futuros.
+***
+Existe un fichero de configuración _.yml_ para cada par modelo-dataset. Por ejemplo, uno para LaneAtt (ResNet18) con dataset CULane o para LaneAtt (ResNet34) con dataset TuSimple. En cada fichero tenemos lo siguiente necesario para inferencia:
+
+* Configuración del modelo:
+    * name: modelo que queremos usar.
+    * backbone: backbone que queremos para el modelo.
+    * S: no sé lo que es, pero hace falta. Suele tener el valor 72.
+    * topk_anchors: indica el número de anchors que se mantienen.
+    * anchors_freq_path: cada dataset tiene su fichero **dataset_anchors_freq.pt**. No sé muy bien para qué lo usan, pero de ese fichero sacan una máscara de _anchors_ que luego filtran con el número indicado en _topk_anchors_.
+    * img_h y img_w: el tamaño de las imágenes de entrada al modelo.
+    * test_parameters:
+        * conf_threshold: umbral para considerar una línea como buena.
+        * nms_thres: no sé lo que es.
+        * nms_topk: el número máximo de líneas que se quiere como salida.
+
+También hay parámetros para el entrenamiento y para el dataset, pero eso no lo necesitamos de momento.
+
+Los pasos para hacer inferencia los tienen encapsulados en el método eval() de la clase `LaneATT/lib/runner.py` y, resumiendo, son los siguientes:
+
+* Crean una instancia del modelo indicado en la configuración con los parámetros indicados, en nuestro caso siempre es `LaneATT/lib/models/laneatt.py`. Es el script que contiene la arquitectura neuronal.
+
+* Cargan los pesos al modelo, que los tienen almacenados en el directorio `LaneATT/experiments`.
+
+* Crean un DataLoader con una clase `LaneATT/lib/datasets/lane_dataset` bastante compleja que preprocesa las etiquetas y frames de los datasets de competición para usarlas en su modelo. En nuestro caso lo podemos eliminar y basta con transformar nuestros frames de entrada a tensores con las siguientes transformaciones de Pytorch: ToPILImage(), Resize((360, 640)), ToTensor(). De todo lo que hacen en la clase, es lo único que he necesitado para que funcione.
+
+* Meten cada uno de los tensores al modelo y los _test_parameters_. El modelo devuelve las predicciones y las procesan para transformarlas en una lista de objetos `LaneATT/lib/lane.py`. Cada objeto contiene las coordenadas de puntos de las líneas detectadas.
+
+***
+
+Tras entender cuáles eran las partes necesarias del código para hacer inferencia, me creé yo mi propio script con sólo esas partes y eliminé todo el código innecesario. Logré hacerlo funcionar, quedó todo muy simple y ya puedo hacer inferencia sobre frames propios.
 
 A continuación muestro un ejemplo de LaneATT funcionando con mi script en un frame propio.
 
 ![](https://github.com/jamarma/tfm-muva/blob/main/wiki/febrero2024/laneatt-inference-1.png)
+
+El proceso que seguí de ir leyendo el código fuente original (que al principio asustaba bastante y no sabía por donde cogerlo) e ir eliminando las partes innecesarias para nuestro propósito, me ha servido para comprender bien su funcionamiento. Además, me sirve como base para comprender cómo poder usar métodos futuros.
 
 ### CLRNet
 
@@ -132,3 +163,4 @@ La solución sería compilarlo todo con CUDA 9, pero eso de momento creo que no 
 > [Código fuente de UFLDv2](https://github.com/cfzd/Ultra-Fast-Lane-Detection-v2)
 
 > Funcionando en python3.10.12, CUDA 12.1, torch==2.2.0 y torchvision==0.17.0
+***
