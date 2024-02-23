@@ -86,7 +86,7 @@ Existe un fichero de configuración _.yml_ para cada par modelo-dataset. Por eje
     * backbone: backbone que queremos para el modelo.
     * S: no sé lo que es, pero hace falta. Suele tener el valor 72.
     * topk_anchors: indica el número de anchors que se mantienen.
-    * anchors_freq_path: cada dataset tiene su fichero **dataset_anchors_freq.pt**. No sé muy bien para qué lo usan, pero de ese fichero sacan una máscara de _anchors_ que luego filtran con el número indicado en _topk_anchors_.
+    * anchors_freq_path: cada dataset tiene su fichero _dataset_anchors_freq.pt_. No sé muy bien para qué lo usan, pero de ese fichero sacan una máscara de _anchors_ que luego filtran con el número indicado en _topk_anchors_.
     * img_h y img_w: el tamaño de las imágenes de entrada al modelo.
     * test_parameters:
         * conf_threshold: umbral para considerar una línea como buena.
