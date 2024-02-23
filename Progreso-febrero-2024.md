@@ -160,4 +160,3 @@ La solución sería compilarlo todo con CUDA 9, pero eso de momento creo que no 
 > [Código fuente de UFLDv2](https://github.com/cfzd/Ultra-Fast-Lane-Detection-v2)
 
 > Funcionando en python3.10.12, CUDA 12.1, torch==2.2.0 y torchvision==0.17.0
-***
