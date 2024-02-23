@@ -79,7 +79,6 @@ Método basado en _anchors_ típico en detección de objetos (YOLO, SSD). Define
 
 Esta vez sí que he logrado entender el código, por lo menos la forma con la que hace inferencia. A continuación hago un resumen de cómo tienen estructurado el código y cómo funciona:
 
-***
 Existe un fichero de configuración _.yml_ para cada par modelo-dataset. Por ejemplo, uno para LaneAtt (ResNet18) con dataset CULane o para LaneAtt (ResNet34) con dataset TuSimple. En cada fichero tenemos lo siguiente necesario para inferencia:
 
 * Configuración del modelo:
@@ -105,8 +104,6 @@ Los pasos para hacer inferencia los tienen encapsulados en el método eval() de 
 * Crean un DataLoader con una clase `LaneATT/lib/datasets/lane_dataset` bastante compleja que preprocesa las etiquetas y frames de los datasets de competición para usarlas en su modelo. En nuestro caso lo podemos eliminar y basta con transformar nuestros frames de entrada a tensores con las siguientes transformaciones de Pytorch: ToPILImage(), Resize((360, 640)), ToTensor(). De todo lo que hacen en la clase, es lo único que he necesitado para que funcione.
 
 * Meten cada uno de los tensores al modelo y los _test_parameters_. El modelo devuelve las predicciones y las procesan para transformarlas en una lista de objetos `LaneATT/lib/lane.py`. Cada objeto contiene las coordenadas de puntos de las líneas detectadas.
-
-***
 
 Tras entender cuáles eran las partes necesarias del código para hacer inferencia, me creé yo mi propio script con sólo esas partes y eliminé todo el código innecesario. Logré hacerlo funcionar, quedó todo muy simple y ya puedo hacer inferencia sobre frames propios.
 
