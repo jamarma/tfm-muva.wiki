@@ -72,9 +72,9 @@ ujson==5.9.0
 numpy==1.19.0
 ```
 
-***
 Método basado en _anchors_ típico en detección de objetos (YOLO, SSD). Define un _anchor_ como una _línea virtual_ en el plano imagen compuesta por un punto de origen y una dirección. Se usa una CNN (ResNet) como _backbone_ para extraer características de la imagen de entrada, después cada _anchor_ se proyecta sobre el mapa de características, esta proyección se concatena con otro conjunto de características generado por un modelo de atención y, por último, hay dos cabezales que realizan las predicciones finales: uno de clasificación para dar la probabilidad de ser línea, y otro de regresión para ofrecer los parámetros de localización de la línea. Se utiliza el modelo de atención, que es una red densa que genera características que agregan información global, porque la información del vector de características de la proyección suele ser información local y no es suficiente para realizar predicciones en situaciones con oclusiones o líneas de carril borradas.
-***
+
+![](https://github.com/lucastabelini/LaneATT/raw/main/data/figures/method-overview.png)
 
 
 Esta vez sí que he logrado entender el código, por lo menos la forma con la que hace inferencia.
