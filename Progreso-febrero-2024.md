@@ -172,7 +172,7 @@ sudo apt-get -y update
 sudo apt-get install -y python3-pip libopenblas-dev
 ```
 
-En el siguiente comando `v511` significa la versión 5.1.1 de JetPack y `torch-2.0.0+nv23.05-cp38-cp38-linux_aarch64.whl` es la versión deseada de PyTorch.
+En el siguiente comando, `v511` significa la versión 5.1.1 de JetPack y `torch-2.0.0+nv23.05-cp38-cp38-linux_aarch64.whl` es la versión deseada de PyTorch.
 ```
 export TORCH_INSTALL=https://developer.download.nvidia.cn/compute/redist/jp/v511/pytorch/torch-2.0.0+nv23.05-cp38-cp38-linux_aarch64.whl
 
