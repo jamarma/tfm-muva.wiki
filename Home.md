@@ -17,6 +17,7 @@ Esta **wiki** está diseñada para subir actualizaciones sobre mi **progreso men
 ## Guías
 
 * [Manejar múltiples versiones de CUDA](https://github.com/jamarma/tfm-muva/wiki/Manejar-m%C3%BAltiples-versiones-de-CUDA)
+* [Instalación de Pytorch en NVIDIA Jetson](https://github.com/jamarma/tfm-muva/wiki/Instalaci%C3%B3n-de-Pytorch-en-NVIDIA-Jetson)
 
 ## Progreso mensual
 
