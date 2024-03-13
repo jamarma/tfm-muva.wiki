@@ -36,14 +36,7 @@ Dependencias necesarias.
 sudo apt-get install libjpeg-dev zlib1g-dev libpython3-dev libopenblas-dev libavcodec-dev libavformat-dev libswscale-dev
 ```
 
-Clonar el repositorio oficial con la versión deseada, en este caso 0.15.1.
-```
-git clone --branch v0.15.1 https://github.com/pytorch/vision torchvision
-cd torchvision
-```
-
 Instalar torchvision.
 ```
-export BUILD_VERSION=0.15.1
-python3 setup.py install --user
+pip install torchvision==0.15.1
 ```
