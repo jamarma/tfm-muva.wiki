@@ -175,21 +175,3 @@ La solución sería compilarlo todo con CUDA 9, pero eso de momento creo que no 
 > Funcionando en python3.10.12, CUDA 12.1, torch==2.2.0 y torchvision==0.17.0
 
 He hecho funcionar su script de ejemplo con los datos de test de CULane, pero no he conseguido hacer yo un script propio que haga uso del modelo para inferencia.
-
-## Ejecución de los modelos en Jetson Xavier NX
-
-Voy a intentar ejecutar los modelos de detección de carril en una Jetson Xavier NX. La Jetson tiene instalado JetPack 5.1.2. Para instalar Pytorch he seguido los siguientes pasos:
-
-```
-sudo apt-get -y update
-sudo apt-get install -y python3-pip libopenblas-dev
-```
-
-En el siguiente comando, `v511` significa la versión 5.1.1 de JetPack y `torch-2.0.0+nv23.05-cp38-cp38-linux_aarch64.whl` es la versión deseada de PyTorch.
-```
-export TORCH_INSTALL=https://developer.download.nvidia.cn/compute/redist/jp/v511/pytorch/torch-2.0.0+nv23.05-cp38-cp38-linux_aarch64.whl
-
-pip install numpy==1.19.0
-pip install --no-cache $TORCH_INSTALL
-```
-
