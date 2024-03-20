@@ -77,13 +77,27 @@ Viendo lo complicado que es entender el código de [LaneDet](https://github.com/
 
 > [Código fuente de LaneATT](https://github.com/lucastabelini/LaneATT)
 
-> Funcionando en python3.8, CUDA 12.1, torch==2.2.0 y torchvision==0.17.0
+> Funcionando en python3.10, CUDA 12.1, torch==2.2.1 y torchvision==0.17.1
 
 ```
-Cambios en requirements:
+Requirements:
 
+opencv_python==4.9.0.80
+Shapely==1.7.0
+xmljson==0.2.0
+thop==0.0.31.post2005241907
+matplotlib==3.8.3
+imgaug==0.4.0
+scipy==1.12.0
+p_tqdm==1.3.3
+lxml==5.1.0
+tqdm==4.43.0
 ujson==5.9.0
-numpy==1.19.0
+numpy==1.23.1
+PyYAML==5.3.1
+scikit_learn==1.4.1.post1
+tensorboard==2.3.0
+gdown==5.1.0
 ```
 
 #### Ejecución del código original con CULane
