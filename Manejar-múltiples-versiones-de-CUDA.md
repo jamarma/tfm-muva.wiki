@@ -8,6 +8,8 @@ Elegir la versión de CUDA deseada en [https://developer.nvidia.com/cuda-toolkit
 
 En esta guía realizaré la instalación de CUDA 12.1 en Ubuntu 22.04.
 
+![image](https://github.com/jamarma/tfm-muva/assets/60138801/40d5dcd7-a7c8-47b6-80a8-3da35ef49872)
+
 Descargamos el instalador.
 
 > **IMPORTANTE:** tiene que ser la versión _runfile (local)_ para poder evitar que se instalen nuevos drivers en nuestra máquina.
